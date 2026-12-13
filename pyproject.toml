@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sqlite-null-order-parity"
+version = "0.1.0a1"
+description = "FR: Comparer deux tris SQL avec NULL sur SQLite | EN: Compare two SQL sorts with NULL on SQLite | ES: Comparar dos órdenes SQL con NULL en SQLite"
+requires-python = ">=3.11"
+license = "MIT"
+
+[project.scripts]
+sqlite-null-order-parity = "sqlite_null_order_parity.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["sqlite_null_order_parity*"]
